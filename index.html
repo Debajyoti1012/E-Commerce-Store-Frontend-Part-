@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>E-Commerce Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Store</h1>
+    <input type="text" id="search" placeholder="Search products…" />
+    <select id="sort">
+      <option value="">Sort By</option>
+      <option value="price-asc">Price: Low - High</option>
+      <option value="price-desc">Price: High - Low</option>
+      <option value="name-asc">Name: A - Z</option>
+      <option value="name-desc">Name: Z - A</option>
+    </select>
+    <button id="cart-button">Cart (<span id="cart-count">0</span>)</button>
+  </header>
+  <nav>
+    <button class="category" data-category="all">All</button>
+    <button class="category" data-category="electronics">Electronics</button>
+    <button class="category" data-category="clothing">Clothing</button>
+    <button class="category" data-category="books">Books</button>
+  </nav>
+  <main>
+    <aside>
+      <h3>Filter by Price</h3>
+      <input type="number" id="min-price" placeholder="Min">
+      <input type="number" id="max-price" placeholder="Max">
+      <button id="apply-filter">Apply</button>
+    </aside>
+    <section id="product-list"></section>
+  </main>
+  <!-- Cart Modal -->
+  <div id="cart-modal" class="modal">
+    <div class="modal-content">
+      <span class="close" id="close-cart">&times;</span>
+      <h2>Shopping Cart</h2>
+      <div id="cart-items"></div>
+      <button id="checkout">Checkout</button>
+      <div id="checkout-msg"></div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

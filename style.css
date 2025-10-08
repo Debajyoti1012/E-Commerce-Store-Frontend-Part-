@@ -1,0 +1,115 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: plum;
+}
+header {
+  background: rgb(0, 128, 0);
+  color: #fff;
+  padding: 15px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+header h1 { flex: 1; }
+nav {
+  background: #eee;
+  padding: 10px;
+  display: flex;
+  gap: 10px;
+}
+nav .category {
+  background:peru;
+  border: 1px solid #bbb;
+  padding: 6px 14px;
+  cursor: pointer;
+}
+main {
+  display: flex;
+  margin: 20px 40px;
+  gap: 40px;
+}
+aside {
+  width: 180px;
+  background: #fff;
+  border-radius: 8px;
+  padding: 15px;
+  box-shadow: 0 1px 6px #aaa1;
+  height: fit-content;
+}
+section#product-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+  gap: 20px;
+  width: 100%;
+}
+.product-card {
+  background: #fff;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 1px 6px #aaa1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.product-card img {
+  width: 120px;
+  height: 110px;
+  object-fit: cover;
+}
+.product-card h3 {
+  margin: 8px 0 4px 0;
+  font-size: 1.05em;
+}
+.product-card .price {
+  color: #008050;
+  font-weight: bold;
+}
+.product-card button {
+  margin-top: 10px;
+  padding: 7px 15px;
+  background: #2a7eea;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.modal {
+  display: none;
+  position: fixed; 
+  z-index: 100; 
+  left: 0; top: 0;
+  width: 100%; height: 100%;
+  overflow: auto;
+  background: #0007;
+}
+.modal-content {
+  background: #fff;
+  margin: 7% auto; 
+  padding: 20px;
+  border-radius: 8px;
+  width: 400px;
+  position: relative;
+}
+.close {
+  position: absolute; top: 10px; right: 18px;
+  font-size: 1.5em;
+  cursor: pointer;
+}
+#cart-items { margin-bottom: 15px;}
+#cart-items .cart-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border-bottom: 1px solid #ddd;
+  padding: 7px 0;
+}
+#cart-items .cart-row:last-child { border-bottom: none; }
+#cart-items .cart-title {
+  flex: 1;
+}
+#checkout-msg {
+  color: #0c6824;
+  font-size: 1.2em;
+  margin-top: 12px;
+}
